@@ -1,0 +1,6 @@
+{
+  "name": "Crema & Co. | Specialty Coffee & Bakery",
+  "description": "Premium specialty coffee shop and artisanal bakery in Gulshan Avenue, Dhaka, Bangladesh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
