@@ -1,0 +1,4 @@
+[build]
+  base = "crema"
+  command = "npm install && npm run build"
+  publish = "dist"
